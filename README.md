@@ -104,6 +104,8 @@ Rode `make` para ver todos os comandos. No VS Code, `.vscode/settings.json` já 
 - LinkedIn: [linkedin.com/in/naiara-bedin](https://www.linkedin.com/in/naiara-bedin)
 - GitHub: [@nrbedin](https://github.com/nrbedin)
 
+Outro projeto: [pos_payment_kit](https://github.com/nrbedin/pos_payment_kit), plugin Flutter com lado nativo em Java para pagamentos em terminais POS Android, com app de exemplo em camadas.
+
 ## Licença
 
 MIT
